@@ -83,7 +83,9 @@ The free kit gets you started. When the business is real and the paper starts pi
 
 **Publisher = LemDev. You own your business and your customer list. We build tools; we don't take a cut of your jobs.**
 
-Prices for a build are quoted per business before any work starts — no surprises, and nothing is owed for this free kit.
+**Build price: $199 founding price for the first 3 buyers. Then $299. Optional support: $20/month** (skip it if you don't want it). Nothing is owed for this free kit.
+
+**To claim a founding spot:** email **desk@lemdev.com** with the business you picked. We confirm your spot and the exact build before any payment — no surprises.
 
 **Talk to us:** desk@lemdev.com · [LemDev.com](https://lemdev.com)
 
