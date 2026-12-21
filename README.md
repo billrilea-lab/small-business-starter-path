@@ -85,6 +85,8 @@ The free kit gets you started. When the business is real and the paper starts pi
 
 **Build price: $199 founding price for the first 3 buyers. Then $299. Optional support: $20/month** (skip it if you don't want it). Nothing is owed for this free kit.
 
+**Get the free starter checklist pack for your pick:** email **desk@lemdev.com** with the business you picked and ask for the checklist pack. We send it free, and a few short follow-up notes with tips for that business. No spam, no pressure — reply STOP and they end.
+
 **To claim a founding spot:** email **desk@lemdev.com** with the business you picked. We confirm your spot and the exact build before any payment — no surprises.
 
 **Talk to us:** desk@lemdev.com · [LemDev.com](https://lemdev.com)
